@@ -1,0 +1,7 @@
+metrics:
+  - cagr
+  - volatility
+  - sharpe
+  - max_drawdown
+  - turnover
+  - hit_rate

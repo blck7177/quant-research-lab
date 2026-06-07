@@ -1,0 +1,31 @@
+{
+  "artifacts": [],
+  "bundle_manifest": {
+    "created_at": "20260606T050706Z",
+    "end": "2015-12-31",
+    "rows": 4024,
+    "source_hash": "74605b72ca75e739b756f6ac780d52d7871dbee7203c02755310465ee02efaef",
+    "split": "train",
+    "start": "2000-01-01",
+    "tickers": [
+      "DBC",
+      "EEM",
+      "EFA",
+      "GLD",
+      "HYG",
+      "IEF",
+      "IWM",
+      "LQD",
+      "QQQ",
+      "SPY",
+      "TLT"
+    ]
+  },
+  "created_at": "20260606T050706Z",
+  "script": "/home/ubuntu/quant-research-lab/research/analysis/rebaseline_protected.py",
+  "script_hash": "9ba131e3f8486c54405648ce4dc03e33e327d2d085d50a1981d69fe68765378f",
+  "split": "train",
+  "status": "success",
+  "stderr_lines": 0,
+  "stdout_lines": 2
+}

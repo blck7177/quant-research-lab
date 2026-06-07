@@ -1,0 +1,26 @@
+{
+  "artifacts": [
+    "validation_result.json"
+  ],
+  "bundle_manifest": {
+    "created_at": "20260606T034732Z",
+    "end": "2015-12-31",
+    "rows": 4024,
+    "source_hash": "74230dd551b7b1d42f3e2313e36bd036261b4ba2bf0c74defe74ebda9eaac7da",
+    "split": "train",
+    "start": "2000-01-01",
+    "tickers": [
+      "GLD",
+      "QQQ",
+      "SPY",
+      "TLT"
+    ]
+  },
+  "created_at": "20260606T034732Z",
+  "script": "/home/ubuntu/quant-research-lab/research/analysis/test_valid_analysis.py",
+  "script_hash": "370143ba2840062f66184fb34708a2199db648070191a030cc28da80de6086d6",
+  "split": "train",
+  "status": "success",
+  "stderr_lines": 0,
+  "stdout_lines": 6
+}

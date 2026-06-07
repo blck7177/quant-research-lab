@@ -1,0 +1,23 @@
+{
+  "adjustment_method": "auto_adjust=True",
+  "dataset_id": "yfinance_SPY_QQQ_TLT_GLD_20000101_20221231",
+  "download_timestamp": "2026-06-05T06:35:49.170607+00:00",
+  "end_date": "2022-12-31",
+  "fields": [
+    "close"
+  ],
+  "frequency": "daily",
+  "license_usage_note": "Public data source. Verify provider terms before production use.",
+  "missing_data_treatment": "drop all-empty rows, forward-fill remaining missing prices",
+  "output_prices": "data/processed/prices.parquet",
+  "output_returns": "data/processed/returns.parquet",
+  "source": "yfinance",
+  "start_date": "2000-01-01",
+  "survivorship_risk_note": "Ticker list is user/agent selected and may contain survivorship bias.",
+  "tickers": [
+    "SPY",
+    "QQQ",
+    "TLT",
+    "GLD"
+  ]
+}

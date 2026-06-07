@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "defaults": {
+    "security": "deny",
+    "ask": "on-miss",
+    "askFallback": "deny"
+  },
+  "agents": {
+    "main": {
+      "security": "allowlist",
+      "ask": "on-miss",
+      "askFallback": "deny",
+      "autoAllowSkills": false,
+      "allowlist": [
+        {
+          "id": "qrlab-collect",
+          "pattern": "YOUR_PROJECT_ROOT/wrappers/qrlab_collect",
+          "source": "manual"
+        },
+        {
+          "id": "qrlab-validate-strategy",
+          "pattern": "YOUR_PROJECT_ROOT/wrappers/qrlab_validate_strategy",
+          "source": "manual"
+        },
+        {
+          "id": "qrlab-run-backtest",
+          "pattern": "YOUR_PROJECT_ROOT/wrappers/qrlab_run_backtest",
+          "source": "manual"
+        },
+        {
+          "id": "qrlab-summarize-experiment",
+          "pattern": "YOUR_PROJECT_ROOT/wrappers/qrlab_summarize_experiment",
+          "source": "manual"
+        },
+        {
+          "id": "qrlab-run-analysis",
+          "pattern": "YOUR_PROJECT_ROOT/wrappers/qrlab_run_analysis",
+          "source": "manual"
+        },
+        {
+          "id": "qrlab-diagnose-experiment",
+          "pattern": "YOUR_PROJECT_ROOT/wrappers/qrlab_diagnose_experiment",
+          "source": "manual"
+        },
+        {
+          "id": "qrlab-validate-report",
+          "pattern": "YOUR_PROJECT_ROOT/wrappers/qrlab_validate_report",
+          "source": "manual"
+        }
+      ]
+    }
+  }
+}

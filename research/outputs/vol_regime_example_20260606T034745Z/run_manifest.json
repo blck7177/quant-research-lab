@@ -1,0 +1,27 @@
+{
+  "artifacts": [
+    "spy_vol_regime_stats.csv",
+    "summary.json"
+  ],
+  "bundle_manifest": {
+    "created_at": "20260606T034745Z",
+    "end": "2015-12-31",
+    "rows": 4024,
+    "source_hash": "74230dd551b7b1d42f3e2313e36bd036261b4ba2bf0c74defe74ebda9eaac7da",
+    "split": "train",
+    "start": "2000-01-01",
+    "tickers": [
+      "GLD",
+      "QQQ",
+      "SPY",
+      "TLT"
+    ]
+  },
+  "created_at": "20260606T034745Z",
+  "script": "/home/ubuntu/quant-research-lab/research/analysis/example_vol_regime.py",
+  "script_hash": "df692dda4e5f42a5fe0b2412a2994270a2e4a2c20084fe0ea1c278a8c5e03e7c",
+  "split": "train",
+  "status": "success",
+  "stderr_lines": 0,
+  "stdout_lines": 11
+}

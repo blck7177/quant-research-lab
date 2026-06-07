@@ -1,0 +1,31 @@
+{
+  "artifacts": [],
+  "bundle_manifest": {
+    "created_at": "20260606T053825Z",
+    "end": "2015-12-31",
+    "rows": 4024,
+    "source_hash": "74605b72ca75e739b756f6ac780d52d7871dbee7203c02755310465ee02efaef",
+    "split": "train",
+    "start": "2000-01-01",
+    "tickers": [
+      "DBC",
+      "EEM",
+      "EFA",
+      "GLD",
+      "HYG",
+      "IEF",
+      "IWM",
+      "LQD",
+      "QQQ",
+      "SPY",
+      "TLT"
+    ]
+  },
+  "created_at": "20260606T053825Z",
+  "script": "/home/ubuntu/quant-research-lab/research/analysis/regime_cluster_scan.py",
+  "script_hash": "22562666bec5145f9eff8b32395babcf391b8d5d089fbbc681207d1bcfba6bb1",
+  "split": "train",
+  "status": "error",
+  "stderr_lines": 4,
+  "stdout_lines": 0
+}

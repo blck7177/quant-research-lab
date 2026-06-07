@@ -1,0 +1,17 @@
+// Paste the relevant sections into ~/.openclaw/openclaw.json
+// Do NOT copy this file wholesale — merge manually into your existing config.
+//
+// Required for this project:
+{
+  "tools": {
+    "exec": {
+      "mode": "allowlist",
+      "strictInlineEval": true   // blocks python3 -c, bash -c, sh -c inline eval
+    }
+  }
+
+  // Optional: if using local market-agent service
+  // "httpTools": {
+  //   "allowedOrigins": ["http://127.0.0.1:8000"]
+  // }
+}

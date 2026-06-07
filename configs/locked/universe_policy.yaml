@@ -1,0 +1,18 @@
+allowed_tickers:
+  - SPY
+  - QQQ
+  - IWM
+  - EFA
+  - EEM
+  - TLT
+  - IEF
+  - GLD
+  - VNQ
+  - HYG
+  - LQD
+
+phase_1a:
+  long_only: true
+  allow_shorting: false
+  allow_leverage: false
+  max_row_weight_sum: 1.0

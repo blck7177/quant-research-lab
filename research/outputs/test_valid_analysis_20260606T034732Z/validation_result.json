@@ -1,0 +1,13 @@
+{
+  "split": "train",
+  "date_min": "2000-01-03",
+  "date_max": "2015-12-30",
+  "rows": 4024,
+  "tickers": [
+    "GLD",
+    "QQQ",
+    "SPY",
+    "TLT"
+  ],
+  "leakage_check": "passed"
+}

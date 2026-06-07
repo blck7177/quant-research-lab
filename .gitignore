@@ -1,0 +1,64 @@
+# ── Runtime outputs ──────────────────────────────────────────────────────────
+runs/*
+!runs/README.md
+!runs/.gitkeep
+
+# ── Agent work area ───────────────────────────────────────────────────────────
+agent_work/outputs/*
+agent_work/drafts/*
+!agent_work/README.md
+
+# ── Experiments ──────────────────────────────────────────────────────────────
+# Keep the index file but not individual run directories
+experiments/exp_*/
+!experiments/index.jsonl
+!experiments/README.md
+
+# ── Market data ──────────────────────────────────────────────────────────────
+# Raw and processed data are re-downloaded via qrlab_collect
+data/raw/*
+data/processed/*
+!data/manifests/
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+.env
+
+# ── Jupyter / IPython ────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Test / coverage cache ─────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+
+# ── OS / editor ──────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# ── Secrets / credentials ────────────────────────────────────────────────────
+*.env
+*.key
+*.pem
+secrets/

@@ -1,0 +1,827 @@
+{
+  "experiments": {
+    "exp_20260605T063555Z": {
+      "created_at": null,
+      "decision": null,
+      "diagnostics": {
+        "agent_flags": [],
+        "available": false,
+        "system_flags": [],
+        "worst_subperiod": null,
+        "worst_subperiod_sharpe": null
+      },
+      "exp_id": "exp_20260605T063555Z",
+      "experiment_name": "dry_run_smoke_test",
+      "last_updated_at": "2026-06-06T04:46:12+00:00",
+      "metrics": {
+        "cagr": 0.02862976401593631,
+        "max_drawdown": -0.31449555808742724,
+        "train_sharpe": 0.3784217637529145,
+        "turnover": 0.00012425447316103378
+      },
+      "report": {
+        "available": true,
+        "missing_sections": [],
+        "placeholder_count": 13
+      },
+      "report_validated": false,
+      "split": "train",
+      "status": "unvalidated",
+      "strategy": "strategies/_mock_test.py",
+      "validation": {
+        "issues": []
+      }
+    },
+    "exp_20260605T063633Z": {
+      "created_at": null,
+      "decision": null,
+      "diagnostics": {
+        "agent_flags": [],
+        "available": false,
+        "system_flags": [],
+        "worst_subperiod": null,
+        "worst_subperiod_sharpe": null
+      },
+      "exp_id": "exp_20260605T063633Z",
+      "experiment_name": "error_test",
+      "last_updated_at": "2026-06-06T04:46:12+00:00",
+      "metrics": {
+        "cagr": null,
+        "max_drawdown": null,
+        "train_sharpe": null,
+        "turnover": null
+      },
+      "report": {
+        "available": false,
+        "missing_sections": [],
+        "placeholder_count": null
+      },
+      "report_validated": false,
+      "split": "validation",
+      "status": "failed",
+      "strategy": "strategies/_mock_test.py",
+      "validation": {
+        "issues": []
+      }
+    },
+    "exp_20260605T063733Z": {
+      "created_at": null,
+      "decision": null,
+      "diagnostics": {
+        "agent_flags": [],
+        "available": false,
+        "system_flags": [],
+        "worst_subperiod": null,
+        "worst_subperiod_sharpe": null
+      },
+      "exp_id": "exp_20260605T063733Z",
+      "experiment_name": "integrity_test",
+      "last_updated_at": "2026-06-06T04:46:12+00:00",
+      "metrics": {
+        "cagr": null,
+        "max_drawdown": null,
+        "train_sharpe": null,
+        "turnover": null
+      },
+      "report": {
+        "available": false,
+        "missing_sections": [],
+        "placeholder_count": null
+      },
+      "report_validated": false,
+      "split": "train",
+      "status": "failed",
+      "strategy": "strategies/_mock_test.py",
+      "validation": {
+        "issues": []
+      }
+    },
+    "exp_20260605T135438Z": {
+      "created_at": null,
+      "decision": null,
+      "diagnostics": {
+        "agent_flags": [],
+        "available": false,
+        "system_flags": [],
+        "worst_subperiod": null,
+        "worst_subperiod_sharpe": null
+      },
+      "exp_id": "exp_20260605T135438Z",
+      "experiment_name": "cross_asset_trend_rotation_train_1",
+      "last_updated_at": "2026-06-06T04:46:12+00:00",
+      "metrics": {
+        "cagr": 0.059749474202232644,
+        "max_drawdown": -0.4315169443127409,
+        "train_sharpe": 0.4384716003940865,
+        "turnover": 0.017051229437955607
+      },
+      "report": {
+        "available": true,
+        "missing_sections": [],
+        "placeholder_count": 0
+      },
+      "report_validated": false,
+      "split": "train",
+      "status": "unvalidated",
+      "strategy": "strategies/cross_asset_trend_rotation.py",
+      "validation": {
+        "issues": []
+      }
+    },
+    "exp_20260605T135547Z": {
+      "created_at": null,
+      "decision": null,
+      "diagnostics": {
+        "agent_flags": [],
+        "available": false,
+        "system_flags": [],
+        "worst_subperiod": null,
+        "worst_subperiod_sharpe": null
+      },
+      "exp_id": "exp_20260605T135547Z",
+      "experiment_name": "cross_asset_trend_rotation_train_2",
+      "last_updated_at": "2026-06-06T04:46:12+00:00",
+      "metrics": {
+        "cagr": 0.059749474202232644,
+        "max_drawdown": -0.4315169443127409,
+        "train_sharpe": 0.4384716003940865,
+        "turnover": 0.017051229437955607
+      },
+      "report": {
+        "available": true,
+        "missing_sections": [],
+        "placeholder_count": 0
+      },
+      "report_validated": false,
+      "split": "train",
+      "status": "unvalidated",
+      "strategy": "strategies/cross_asset_trend_rotation.py",
+      "validation": {
+        "issues": []
+      }
+    },
+    "exp_20260605T140748Z": {
+      "created_at": null,
+      "decision": null,
+      "diagnostics": {
+        "agent_flags": [],
+        "available": false,
+        "system_flags": [],
+        "worst_subperiod": null,
+        "worst_subperiod_sharpe": null
+      },
+      "exp_id": "exp_20260605T140748Z",
+      "experiment_name": "iter_01_shorter_lookback",
+      "last_updated_at": "2026-06-06T04:46:12+00:00",
+      "metrics": {
+        "cagr": 0.0725320283187394,
+        "max_drawdown": -0.46865447130222027,
+        "train_sharpe": 0.503550475179464,
+        "turnover": 0.024168977984891718
+      },
+      "report": {
+        "available": true,
+        "missing_sections": [],
+        "placeholder_count": 13
+      },
+      "report_validated": false,
+      "split": "train",
+      "status": "unvalidated",
+      "strategy": "strategies/cross_asset_trend_rotation.py",
+      "validation": {
+        "issues": []
+      }
+    },
+    "exp_20260605T140821Z": {
+      "created_at": null,
+      "decision": null,
+      "diagnostics": {
+        "agent_flags": [],
+        "available": false,
+        "system_flags": [],
+        "worst_subperiod": null,
+        "worst_subperiod_sharpe": null
+      },
+      "exp_id": "exp_20260605T140821Z",
+      "experiment_name": "iter_02_longer_vol",
+      "last_updated_at": "2026-06-06T04:46:12+00:00",
+      "metrics": {
+        "cagr": 0.072408254237043,
+        "max_drawdown": -0.46896277385158835,
+        "train_sharpe": 0.5023181057231805,
+        "turnover": 0.02431614708105259
+      },
+      "report": {
+        "available": true,
+        "missing_sections": [],
+        "placeholder_count": 13
+      },
+      "report_validated": false,
+      "split": "train",
+      "status": "unvalidated",
+      "strategy": "strategies/cross_asset_trend_rotation.py",
+      "validation": {
+        "issues": []
+      }
+    },
+    "exp_20260605T140852Z": {
+      "created_at": null,
+      "decision": null,
+      "diagnostics": {
+        "agent_flags": [],
+        "available": false,
+        "system_flags": [],
+        "worst_subperiod": null,
+        "worst_subperiod_sharpe": null
+      },
+      "exp_id": "exp_20260605T140852Z",
+      "experiment_name": "iter_03_shorter_ma",
+      "last_updated_at": "2026-06-06T04:46:12+00:00",
+      "metrics": {
+        "cagr": 0.06131194513025151,
+        "max_drawdown": -0.5578039598101492,
+        "train_sharpe": 0.4310381267248293,
+        "turnover": 0.028281670543726836
+      },
+      "report": {
+        "available": true,
+        "missing_sections": [],
+        "placeholder_count": 13
+      },
+      "report_validated": false,
+      "split": "train",
+      "status": "unvalidated",
+      "strategy": "strategies/cross_asset_trend_rotation.py",
+      "validation": {
+        "issues": []
+      }
+    },
+    "exp_20260605T140923Z": {
+      "created_at": null,
+      "decision": null,
+      "diagnostics": {
+        "agent_flags": [],
+        "available": false,
+        "system_flags": [],
+        "worst_subperiod": null,
+        "worst_subperiod_sharpe": null
+      },
+      "exp_id": "exp_20260605T140923Z",
+      "experiment_name": "iter_04_min_filter",
+      "last_updated_at": "2026-06-06T04:46:12+00:00",
+      "metrics": {
+        "cagr": 0.06233967164116461,
+        "max_drawdown": -0.5578039598101492,
+        "train_sharpe": 0.43477130357370986,
+        "turnover": 0.028867836150737937
+      },
+      "report": {
+        "available": true,
+        "missing_sections": [],
+        "placeholder_count": 13
+      },
+      "report_validated": false,
+      "split": "train",
+      "status": "unvalidated",
+      "strategy": "strategies/cross_asset_trend_rotation.py",
+      "validation": {
+        "issues": []
+      }
+    },
+    "exp_20260605T140953Z": {
+      "created_at": null,
+      "decision": null,
+      "diagnostics": {
+        "agent_flags": [],
+        "available": false,
+        "system_flags": [],
+        "worst_subperiod": null,
+        "worst_subperiod_sharpe": null
+      },
+      "exp_id": "exp_20260605T140953Z",
+      "experiment_name": "iter_05_shorter_vol",
+      "last_updated_at": "2026-06-06T04:46:12+00:00",
+      "metrics": {
+        "cagr": 0.06204058008051372,
+        "max_drawdown": -0.5565317409603983,
+        "train_sharpe": 0.4322295417938632,
+        "turnover": 0.02884047503070897
+      },
+      "report": {
+        "available": true,
+        "missing_sections": [],
+        "placeholder_count": 13
+      },
+      "report_validated": false,
+      "split": "train",
+      "status": "unvalidated",
+      "strategy": "strategies/cross_asset_trend_rotation.py",
+      "validation": {
+        "issues": []
+      }
+    },
+    "exp_20260606T023846Z": {
+      "created_at": null,
+      "decision": null,
+      "diagnostics": {
+        "agent_flags": [],
+        "available": false,
+        "system_flags": [],
+        "worst_subperiod": null,
+        "worst_subperiod_sharpe": null
+      },
+      "exp_id": "exp_20260606T023846Z",
+      "experiment_name": "source_scan_cycle",
+      "last_updated_at": "2026-06-06T04:46:12+00:00",
+      "metrics": {
+        "cagr": 0.06204058008051372,
+        "max_drawdown": -0.5565317409603983,
+        "train_sharpe": 0.4322295417938632,
+        "turnover": 0.02884047503070897
+      },
+      "report": {
+        "available": true,
+        "missing_sections": [],
+        "placeholder_count": 13
+      },
+      "report_validated": false,
+      "split": "train",
+      "status": "unvalidated",
+      "strategy": "strategies/cross_asset_trend_rotation.py",
+      "validation": {
+        "issues": []
+      }
+    },
+    "exp_20260606T024131Z": {
+      "created_at": null,
+      "decision": null,
+      "diagnostics": {
+        "agent_flags": [],
+        "available": true,
+        "system_flags": [
+          "dot_com_failure",
+          "recovery_period_dependency",
+          "high_regime_sensitivity"
+        ],
+        "worst_subperiod": "dot_com_bust",
+        "worst_subperiod_sharpe": -0.5518923550999973
+      },
+      "exp_id": "exp_20260606T024131Z",
+      "experiment_name": "vol_cond_trend_cycle",
+      "last_updated_at": "2026-06-06T04:46:12+00:00",
+      "metrics": {
+        "cagr": 0.06413554913162223,
+        "max_drawdown": -0.26114722849031013,
+        "train_sharpe": 0.6133943350897975,
+        "turnover": 0.026804209130831057
+      },
+      "report": {
+        "available": true,
+        "missing_sections": [
+          "Baseline Comparison",
+          "Data Used",
+          "Diagnostics Summary",
+          "Failure Modes",
+          "Hypothesis",
+          "Next Iteration",
+          "Results"
+        ],
+        "placeholder_count": 13
+      },
+      "report_validated": false,
+      "split": "train",
+      "status": "incomplete",
+      "strategy": "strategies/vol_conditioned_trend_rotation.py",
+      "validation": {
+        "issues": [
+          "Section 'Hypothesis' contains placeholder text: ['TBD']",
+          "Section 'Data Used' contains placeholder text: ['TBD']",
+          "Section 'Results' contains placeholder text: ['TBD']",
+          "Missing required section: '## Baseline Comparison'",
+          "Missing required section: '## Diagnostics Summary'",
+          "Section 'Failure Modes' contains placeholder text: ['TBD']",
+          "Section 'Next Iteration' contains placeholder text: ['TBD']"
+        ]
+      }
+    },
+    "exp_20260606T034752Z": {
+      "created_at": null,
+      "decision": null,
+      "diagnostics": {
+        "agent_flags": [],
+        "available": false,
+        "system_flags": [],
+        "worst_subperiod": null,
+        "worst_subperiod_sharpe": null
+      },
+      "exp_id": "exp_20260606T034752Z",
+      "experiment_name": "integrity_check_after_r31",
+      "last_updated_at": "2026-06-06T04:46:12+00:00",
+      "metrics": {
+        "cagr": null,
+        "max_drawdown": null,
+        "train_sharpe": null,
+        "turnover": null
+      },
+      "report": {
+        "available": false,
+        "missing_sections": [],
+        "placeholder_count": null
+      },
+      "report_validated": false,
+      "split": "train",
+      "status": "failed",
+      "strategy": "strategies/vol_conditioned_trend_rotation.py",
+      "validation": {
+        "issues": []
+      }
+    },
+    "exp_20260606T034800Z": {
+      "created_at": null,
+      "decision": null,
+      "diagnostics": {
+        "agent_flags": [],
+        "available": false,
+        "system_flags": [],
+        "worst_subperiod": null,
+        "worst_subperiod_sharpe": null
+      },
+      "exp_id": "exp_20260606T034800Z",
+      "experiment_name": "integrity_check_after_r31",
+      "last_updated_at": "2026-06-06T04:46:12+00:00",
+      "metrics": {
+        "cagr": 0.06413554913162223,
+        "max_drawdown": -0.26114722849031013,
+        "train_sharpe": 0.6133943350897975,
+        "turnover": 0.026804209130831057
+      },
+      "report": {
+        "available": true,
+        "missing_sections": [],
+        "placeholder_count": 13
+      },
+      "report_validated": false,
+      "split": "train",
+      "status": "unvalidated",
+      "strategy": "strategies/vol_conditioned_trend_rotation.py",
+      "validation": {
+        "issues": []
+      }
+    },
+    "exp_20260606T035139Z": {
+      "created_at": null,
+      "decision": null,
+      "diagnostics": {
+        "agent_flags": [],
+        "available": true,
+        "system_flags": [
+          "dot_com_failure",
+          "recovery_period_dependency",
+          "high_regime_sensitivity"
+        ],
+        "worst_subperiod": "dot_com_bust",
+        "worst_subperiod_sharpe": -0.5518923550999973
+      },
+      "exp_id": "exp_20260606T035139Z",
+      "experiment_name": "r32_test",
+      "last_updated_at": "2026-06-06T04:46:12+00:00",
+      "metrics": {
+        "cagr": 0.06413554913162223,
+        "max_drawdown": -0.26114722849031013,
+        "train_sharpe": 0.6133943350897975,
+        "turnover": 0.026804209130831057
+      },
+      "report": {
+        "available": true,
+        "missing_sections": [],
+        "placeholder_count": 0
+      },
+      "report_validated": true,
+      "split": "train",
+      "status": "success",
+      "strategy": "strategies/vol_conditioned_trend_rotation.py",
+      "validation": {
+        "issues": []
+      }
+    },
+    "exp_20260606T035706Z": {
+      "created_at": null,
+      "decision": null,
+      "diagnostics": {
+        "agent_flags": [],
+        "available": true,
+        "system_flags": [
+          "dot_com_failure",
+          "recovery_period_dependency",
+          "high_regime_sensitivity"
+        ],
+        "worst_subperiod": "dot_com_bust",
+        "worst_subperiod_sharpe": -0.5518923550999973
+      },
+      "exp_id": "exp_20260606T035706Z",
+      "experiment_name": "r33_e2e_test",
+      "last_updated_at": "2026-06-06T04:46:12+00:00",
+      "metrics": {
+        "cagr": 0.06413554913162223,
+        "max_drawdown": -0.26114722849031013,
+        "train_sharpe": 0.6133943350897975,
+        "turnover": 0.026804209130831057
+      },
+      "report": {
+        "available": true,
+        "missing_sections": [
+          "Baseline Comparison",
+          "Data Used",
+          "Diagnostics Summary",
+          "Failure Modes",
+          "Hypothesis",
+          "Next Iteration",
+          "Results"
+        ],
+        "placeholder_count": 15
+      },
+      "report_validated": false,
+      "split": "train",
+      "status": "incomplete",
+      "strategy": "strategies/vol_conditioned_trend_rotation.py",
+      "validation": {
+        "issues": [
+          "Section 'Hypothesis' contains placeholder text: ['TBD']",
+          "Section 'Data Used' contains placeholder text: ['TBD']",
+          "Section 'Results' contains placeholder text: ['TBD']",
+          "Section 'Baseline Comparison' contains placeholder text: ['TBD']",
+          "Section 'Diagnostics Summary' contains placeholder text: ['TBD']",
+          "Section 'Failure Modes' contains placeholder text: ['TBD']",
+          "Section 'Next Iteration' contains placeholder text: ['TBD']"
+        ]
+      }
+    },
+    "exp_20260606T050715Z": {
+      "created_at": null,
+      "decision": null,
+      "diagnostics": {
+        "agent_flags": [],
+        "available": true,
+        "system_flags": [
+          "dot_com_failure",
+          "high_regime_sensitivity"
+        ],
+        "worst_subperiod": "dot_com_bust",
+        "worst_subperiod_sharpe": -0.42088618460761756
+      },
+      "exp_id": "exp_20260606T050715Z",
+      "experiment_name": "regime_sleeve_cycle_1",
+      "last_updated_at": "2026-06-06T05:23:39+00:00",
+      "metrics": {
+        "cagr": 0.070016434971796,
+        "max_drawdown": -0.2033740218772705,
+        "train_sharpe": 0.5968952018172811,
+        "turnover": 0.030159913828817626
+      },
+      "report": {
+        "available": true,
+        "missing_sections": [],
+        "placeholder_count": 0
+      },
+      "report_validated": true,
+      "split": "train",
+      "status": "success",
+      "strategy": "strategies/regime_sleeve_rotation.py",
+      "validation": {
+        "issues": []
+      }
+    },
+    "exp_20260606T052408Z": {
+      "created_at": null,
+      "decision": null,
+      "diagnostics": {
+        "agent_flags": [],
+        "available": true,
+        "system_flags": [
+          "dot_com_failure",
+          "high_regime_sensitivity"
+        ],
+        "worst_subperiod": "dot_com_bust",
+        "worst_subperiod_sharpe": -0.6587004874119685
+      },
+      "exp_id": "exp_20260606T052408Z",
+      "experiment_name": "regime_sleeve_iter2_weighting",
+      "last_updated_at": "2026-06-06T05:25:06+00:00",
+      "metrics": {
+        "cagr": 0.05991494014458598,
+        "max_drawdown": -0.27611801763418964,
+        "train_sharpe": 0.4982994169820447,
+        "turnover": 0.029982077266448706
+      },
+      "report": {
+        "available": true,
+        "missing_sections": [],
+        "placeholder_count": 15
+      },
+      "report_validated": false,
+      "split": "train",
+      "status": "unvalidated",
+      "strategy": "strategies/regime_sleeve_rotation.py",
+      "validation": {
+        "issues": []
+      }
+    },
+    "exp_20260606T052449Z": {
+      "created_at": null,
+      "decision": null,
+      "diagnostics": {
+        "agent_flags": [],
+        "available": true,
+        "system_flags": [],
+        "worst_subperiod": "recovery_2010_2015",
+        "worst_subperiod_sharpe": 0.40401115720376546
+      },
+      "exp_id": "exp_20260606T052449Z",
+      "experiment_name": "regime_sleeve_iter3_risk_control",
+      "last_updated_at": "2026-06-06T05:24:57+00:00",
+      "metrics": {
+        "cagr": 0.040080180504371565,
+        "max_drawdown": -0.17435037085585303,
+        "train_sharpe": 0.41378154215785234,
+        "turnover": 0.02361421824509073
+      },
+      "report": {
+        "available": true,
+        "missing_sections": [],
+        "placeholder_count": 15
+      },
+      "report_validated": false,
+      "split": "train",
+      "status": "unvalidated",
+      "strategy": "strategies/regime_sleeve_rotation.py",
+      "validation": {
+        "issues": []
+      }
+    },
+    "exp_20260606T053010Z": {
+      "created_at": null,
+      "decision": null,
+      "diagnostics": {
+        "agent_flags": [],
+        "available": true,
+        "system_flags": [
+          "dot_com_failure",
+          "high_regime_sensitivity"
+        ],
+        "worst_subperiod": "dot_com_bust",
+        "worst_subperiod_sharpe": -0.5401139591855852
+      },
+      "exp_id": "exp_20260606T053010Z",
+      "experiment_name": "regime_blend_iter1",
+      "last_updated_at": "2026-06-07T00:54:24+00:00",
+      "metrics": {
+        "cagr": 0.06902825246438149,
+        "max_drawdown": -0.2269452481387273,
+        "train_sharpe": 0.6449491148984287,
+        "turnover": 0.028892869170711075
+      },
+      "report": {
+        "available": true,
+        "missing_sections": [],
+        "placeholder_count": 0
+      },
+      "report_validated": true,
+      "split": "train",
+      "status": "success",
+      "strategy": "strategies/regime_blend_rotation.py",
+      "validation": {
+        "issues": []
+      }
+    },
+    "exp_20260606T054040Z": {
+      "created_at": null,
+      "decision": null,
+      "diagnostics": {
+        "agent_flags": [],
+        "available": true,
+        "system_flags": [],
+        "worst_subperiod": "recovery_2010_2015",
+        "worst_subperiod_sharpe": 0.7396380628242607
+      },
+      "exp_id": "exp_20260606T054040Z",
+      "experiment_name": "regime_cluster_cycle_1",
+      "last_updated_at": "2026-06-06T05:41:08+00:00",
+      "metrics": {
+        "cagr": 0.03801547952440054,
+        "max_drawdown": -0.11422166343693685,
+        "train_sharpe": 0.5500998769120026,
+        "turnover": 0.013332091733638132
+      },
+      "report": {
+        "available": true,
+        "missing_sections": [],
+        "placeholder_count": 15
+      },
+      "report_validated": false,
+      "split": "train",
+      "status": "unvalidated",
+      "strategy": "strategies/regime_cluster_rotation.py",
+      "validation": {
+        "issues": []
+      }
+    },
+    "exp_20260607T005532Z": {
+      "created_at": null,
+      "decision": null,
+      "diagnostics": {
+        "agent_flags": [],
+        "available": true,
+        "system_flags": [],
+        "worst_subperiod": "recovery_2010_2015",
+        "worst_subperiod_sharpe": 0.6181171620218049
+      },
+      "exp_id": "exp_20260607T005532Z",
+      "experiment_name": "regime_cluster_state_cycle_1",
+      "last_updated_at": "2026-06-07T00:55:35+00:00",
+      "metrics": {
+        "cagr": 0.03971669091289898,
+        "max_drawdown": -0.13252369170161438,
+        "train_sharpe": 0.5120174923326367,
+        "turnover": 0.014357935552419852
+      },
+      "report": {
+        "available": true,
+        "missing_sections": [],
+        "placeholder_count": 15
+      },
+      "report_validated": false,
+      "split": "train",
+      "status": "unvalidated",
+      "strategy": "strategies/regime_cluster_state_rotation.py",
+      "validation": {
+        "issues": []
+      }
+    },
+    "exp_20260607T005558Z": {
+      "created_at": null,
+      "decision": null,
+      "diagnostics": {
+        "agent_flags": [],
+        "available": true,
+        "system_flags": [],
+        "worst_subperiod": "recovery_2010_2015",
+        "worst_subperiod_sharpe": 0.677538549072837
+      },
+      "exp_id": "exp_20260607T005558Z",
+      "experiment_name": "regime_cluster_state_cycle_2",
+      "last_updated_at": "2026-06-07T00:56:13+00:00",
+      "metrics": {
+        "cagr": 0.038561698953491375,
+        "max_drawdown": -0.1122927054326528,
+        "train_sharpe": 0.5248407510607144,
+        "turnover": 0.013365867478720168
+      },
+      "report": {
+        "available": true,
+        "missing_sections": [],
+        "placeholder_count": 15
+      },
+      "report_validated": false,
+      "split": "train",
+      "status": "unvalidated",
+      "strategy": "strategies/regime_cluster_state_rotation.py",
+      "validation": {
+        "issues": []
+      }
+    },
+    "exp_20260607T010729Z": {
+      "created_at": null,
+      "decision": null,
+      "diagnostics": {
+        "agent_flags": [],
+        "available": true,
+        "system_flags": [],
+        "worst_subperiod": "recovery_2010_2015",
+        "worst_subperiod_sharpe": 0.705351565076619
+      },
+      "exp_id": "exp_20260607T010729Z",
+      "experiment_name": "regime_cluster_blend_252_k4",
+      "last_updated_at": "2026-06-07T01:07:40+00:00",
+      "metrics": {
+        "cagr": 0.04057024623147831,
+        "max_drawdown": -0.1643505132077756,
+        "train_sharpe": 0.5270355066292178,
+        "turnover": 0.014465951658424235
+      },
+      "report": {
+        "available": true,
+        "missing_sections": [],
+        "placeholder_count": 15
+      },
+      "report_validated": false,
+      "split": "train",
+      "status": "unvalidated",
+      "strategy": "strategies/regime_cluster_blend_rotation.py",
+      "validation": {
+        "issues": []
+      }
+    }
+  },
+  "updated_at": "2026-06-07T01:07:40+00:00",
+  "version": 1
+}

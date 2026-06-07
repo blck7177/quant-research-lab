@@ -1,0 +1,16 @@
+{
+  "split": "train",
+  "date_range": {
+    "start": "2000-01-03",
+    "end": "2015-12-30"
+  },
+  "vol_thresholds": {
+    "33pct": 0.1145,
+    "66pct": 0.176
+  },
+  "regime_counts": {
+    "high": 1361,
+    "mid": 1341,
+    "low": 1321
+  }
+}

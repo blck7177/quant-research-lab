@@ -1,0 +1,24 @@
+{
+  "artifacts": [],
+  "bundle_manifest": {
+    "created_at": "20260606T050318Z",
+    "end": "2015-12-31",
+    "rows": 4024,
+    "source_hash": "74230dd551b7b1d42f3e2313e36bd036261b4ba2bf0c74defe74ebda9eaac7da",
+    "split": "train",
+    "start": "2000-01-01",
+    "tickers": [
+      "GLD",
+      "QQQ",
+      "SPY",
+      "TLT"
+    ]
+  },
+  "created_at": "20260606T050317Z",
+  "script": "/home/ubuntu/quant-research-lab/research/analysis/regime_state_scan.py",
+  "script_hash": "6d916d82ac6b68e9bd2d3434903cfa50a0a19d3d67b2f3ad4d63f91fa5cfba14",
+  "split": "train",
+  "status": "error",
+  "stderr_lines": 26,
+  "stdout_lines": 0
+}
